@@ -1,0 +1,130 @@
+[
+  {
+    "name": "ChatGPT",
+    "description": "OpenAI 出品的 AI 对话助手，可用于写作、编程、翻译、头脑风暴等",
+    "category": "对话助手",
+    "url": "https://chat.openai.com",
+    "price": "免费 / Plus $20/月",
+    "tags": ["对话", "写作", "编程"]
+  },
+  {
+    "name": "Claude",
+    "description": "Anthropic 开发的 AI 助手，擅长长文分析、代码生成和深度推理",
+    "category": "对话助手",
+    "url": "https://claude.ai",
+    "price": "免费 / Pro $20/月",
+    "tags": ["对话", "分析", "编程"]
+  },
+  {
+    "name": "Midjourney",
+    "description": "顶级 AI 图片生成工具，通过 Discord 使用，适合设计、插画创作",
+    "category": "图片生成",
+    "url": "https://www.midjourney.com",
+    "price": "$10/月起",
+    "tags": ["图片", "设计", "艺术"]
+  },
+  {
+    "name": "Stable Diffusion",
+    "description": "开源 AI 图片生成模型，可本地运行或在线使用，完全免费",
+    "category": "图片生成",
+    "url": "https://stability.ai",
+    "price": "免费",
+    "tags": ["图片", "开源", "免费"]
+  },
+  {
+    "name": "DALL·E 3",
+    "description": "OpenAI 的图片生成模型，集成在 ChatGPT Plus 中，理解力强",
+    "category": "图片生成",
+    "url": "https://openai.com/dall-e-3",
+    "price": "ChatGPT Plus 包含",
+    "tags": ["图片", "设计"]
+  },
+  {
+    "name": "Suno",
+    "description": "AI 音乐生成工具，输入歌词和风格即可生成完整歌曲",
+    "category": "音乐音频",
+    "url": "https://suno.ai",
+    "price": "免费 / Pro $10/月",
+    "tags": ["音乐", "创作", "音频"]
+  },
+  {
+    "name": "ElevenLabs",
+    "description": "顶级 AI 语音合成工具，支持多种语言和声音克隆",
+    "category": "音乐音频",
+    "url": "https://elevenlabs.io",
+    "price": "免费 / $5/月起",
+    "tags": ["语音", "配音", "音频"]
+  },
+  {
+    "name": "Runway",
+    "description": "AI 视频生成和编辑工具，文字转视频、背景移除等功能",
+    "category": "视频制作",
+    "url": "https://runwayml.com",
+    "price": "免费 / $15/月起",
+    "tags": ["视频", "创作"]
+  },
+  {
+    "name": "Cursor",
+    "description": "AI 编程编辑器，基于 VS Code，内置 AI 代码补全和对话",
+    "category": "编程开发",
+    "url": "https://cursor.sh",
+    "price": "免费 / Pro $20/月",
+    "tags": ["编程", "开发", "效率"]
+  },
+  {
+    "name": "GitHub Copilot",
+    "description": "GitHub 出品的 AI 编程助手，集成到主流编辑器中",
+    "category": "编程开发",
+    "url": "https://github.com/features/copilot",
+    "price": "$10/月",
+    "tags": ["编程", "开发"]
+  },
+  {
+    "name": "Gamma",
+    "description": "AI PPT 生成工具，输入主题即可自动生成精美的演示文稿",
+    "category": "办公效率",
+    "url": "https://gamma.app",
+    "price": "免费 / Plus $8/月",
+    "tags": ["PPT", "办公", "演示"]
+  },
+  {
+    "name": "Notion AI",
+    "description": "Notion 内嵌的 AI 功能，帮助写作、总结、翻译和头脑风暴",
+    "category": "办公效率",
+    "url": "https://www.notion.so/product/ai",
+    "price": "$10/月",
+    "tags": ["笔记", "写作", "效率"]
+  },
+  {
+    "name": "Jasper",
+    "description": "AI 营销内容写作工具，适合写广告文案、博文和社交媒体内容",
+    "category": "内容写作",
+    "url": "https://www.jasper.ai",
+    "price": "$49/月起",
+    "tags": ["写作", "营销", "文案"]
+  },
+  {
+    "name": "Canva AI",
+    "description": "Canva 内嵌的 AI 设计工具，一键生成图片、排版和设计",
+    "category": "设计工具",
+    "url": "https://www.canva.com",
+    "price": "免费 / Pro $13/月",
+    "tags": ["设计", "图片", "排版"]
+  },
+  {
+    "name": "Remove.bg",
+    "description": "一键移除图片背景，速度快效果好，电商和设计必备",
+    "category": "设计工具",
+    "url": "https://www.remove.bg",
+    "price": "免费 / 按量付费",
+    "tags": ["图片", "抠图", "工具"]
+  },
+  {
+    "name": "Perplexity",
+    "description": "AI 搜索引擎，实时联网查找信息并给出引用来源",
+    "category": "搜索研究",
+    "url": "https://www.perplexity.ai",
+    "price": "免费 / Pro $20/月",
+    "tags": ["搜索", "研究", "信息"]
+  }
+]

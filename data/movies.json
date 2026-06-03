@@ -1,0 +1,82 @@
+[
+  {
+    "name": "B站 (Bilibili)",
+    "category": "综合",
+    "description": "国内最大的弹幕视频平台，大量正版番剧、电影、纪录片免费观看",
+    "url": "https://www.bilibili.com",
+    "note": "部分新番需大会员",
+    "free": "大量免费内容"
+  },
+  {
+    "name": "优酷",
+    "category": "综合",
+    "description": "阿里旗下视频平台，电视剧、综艺、电影资源丰富",
+    "url": "https://www.youku.com",
+    "note": "VIP内容需付费，但免费区仍有很多内容",
+    "free": "免费区内容较多"
+  },
+  {
+    "name": "腾讯视频",
+    "category": "综合",
+    "description": "腾讯旗下，热门电视剧、综艺、国漫版权丰富",
+    "url": "https://v.qq.com",
+    "note": "大量国漫免费观看",
+    "free": "国漫和部分内容免费"
+  },
+  {
+    "name": "爱奇艺",
+    "category": "综合",
+    "description": "影视资源量大，自制剧和综艺口碑好",
+    "url": "https://www.iqiyi.com",
+    "note": "免费区有不少经典内容",
+    "free": "免费区资源较多"
+  },
+  {
+    "name": "西瓜视频",
+    "category": "短视频",
+    "description": "字节跳动旗下，免费电影电视剧和短视频内容丰富",
+    "url": "https://www.ixigua.com",
+    "note": "有很多经典老电影免费看",
+    "free": "大量免费电影"
+  },
+  {
+    "name": "1905电影网",
+    "category": "电影",
+    "description": "央视电影频道官方平台，大量国产经典电影免费在线看",
+    "url": "https://www.1905.com",
+    "note": "正版国产老电影资源多",
+    "free": "海量免费国产电影"
+  },
+  {
+    "name": "抖音",
+    "category": "短视频",
+    "description": "最大的短视频平台，各类影视解说、短剧免费看",
+    "url": "https://www.douyin.com",
+    "note": "影视解说类内容非常丰富",
+    "free": "完全免费"
+  },
+  {
+    "name": "Tubi",
+    "category": "海外",
+    "description": "海外最大免费流媒体，大量好莱坞电影和剧集，广告支持模式",
+    "url": "https://tubitv.com",
+    "note": "需科学上网，纯英文内容",
+    "free": "完全免费（有广告）"
+  },
+  {
+    "name": "YouTube",
+    "category": "海外",
+    "description": "全球最大视频平台，有大量免费电影和剧集的官方频道",
+    "url": "https://www.youtube.com",
+    "note": "搜索'free movies'找到免费电影频道",
+    "free": "合法免费电影频道"
+  },
+  {
+    "name": "Plex",
+    "category": "海外",
+    "description": "提供数千部免费电影和电视节目，含广告但完全合法免费",
+    "url": "https://watch.plex.tv",
+    "note": "需注册账号，含中文内容少",
+    "free": "完全免费（有广告）"
+  }
+]

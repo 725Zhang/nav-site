@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>赚钱Prompt模板 — 资源导航</title>
+<meta name="description" content="复制即用的AI提示词模板：自媒体文案、短视频脚本、电商描述、副业思路">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">🔮 资源导航</a>
+  <ul class="nav-links">
+    <li><a href="index.html">首页</a></li>
+    <li><a href="ai-tools.html">AI工具</a></li>
+    <li><a href="ai-prompts.html">Prompt</a></li>
+    <li><a href="movies.html">影视</a></li>
+    <li><a href="anime.html">动漫</a></li>
+  </ul>
+</nav>
+
+<section class="hero" style="padding:40px 20px 30px">
+  <h1>💡 赚钱 Prompt 模板</h1>
+  <p>复制即用，涵盖自媒体、电商、编程、学习等场景</p>
+</section>
+
+<section class="section container" style="padding-top:0">
+  <div class="toolbar">
+    <input type="text" id="searchBox" class="search-box" placeholder="🔍 搜索模板标题、描述或标签...">
+  </div>
+  <div class="filter-btns" id="filterBtns" style="margin-bottom:24px"></div>
+  <div class="content-grid" id="contentGrid"></div>
+</section>
+
+<footer class="footer">
+  <p>📌 所有链接均为正版合法来源 · 持续更新中 · 建议收藏</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script>initContentPage('data/prompts.json','contentGrid')</script>
+</body>
+</html>

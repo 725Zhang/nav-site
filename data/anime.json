@@ -1,0 +1,58 @@
+[
+  {
+    "name": "B站 (Bilibili)",
+    "description": "国内最大的正版动漫平台，每季新番数量最多，字幕质量高",
+    "url": "https://www.bilibili.com",
+    "category": "新番同步更新",
+    "free": "大部分番剧免费"
+  },
+  {
+    "name": "巴哈姆特動畫瘋",
+    "description": "台湾最大正版动漫平台，繁体字幕，新番更新快",
+    "url": "https://ani.gamer.com.tw",
+    "category": "新番齐全",
+    "free": "免费观看（有广告）"
+  },
+  {
+    "name": "腾讯视频动漫",
+    "description": "国漫独家版权多，《斗罗大陆》《完美世界》等国漫头部作品",
+    "url": "https://v.qq.com",
+    "category": "国漫最强",
+    "free": "多部国漫免费"
+  },
+  {
+    "name": "Crunchyroll",
+    "description": "全球最大动漫流媒体，海量正版日漫，多语言字幕",
+    "url": "https://www.crunchyroll.com",
+    "category": "日漫最多",
+    "free": "免费（有广告）"
+  },
+  {
+    "name": "巴哈姆特",
+    "description": "台湾最大游戏动漫社区，番剧情报、讨论、评分一站式",
+    "url": "https://www.gamer.com.tw",
+    "category": "资讯和讨论",
+    "free": "完全免费"
+  },
+  {
+    "name": "樱花动漫 (信息站)",
+    "description": "动漫资讯聚合站，提供番剧排期表和观看链接汇总",
+    "url": "https://www.yhdmp.com",
+    "category": "番剧排期",
+    "free": "信息聚合"
+  },
+  {
+    "name": "MAL (MyAnimeList)",
+    "description": "全球最大动漫数据库，评分、排名、追番列表管理",
+    "url": "https://myanimelist.net",
+    "category": "评分和资讯",
+    "free": "完全免费"
+  },
+  {
+    "name": "抖音动漫解说",
+    "description": "各类动漫解说博主，几分钟看完一部番的精华",
+    "url": "https://www.douyin.com",
+    "category": "短视频解说",
+    "free": "完全免费"
+  }
+]
